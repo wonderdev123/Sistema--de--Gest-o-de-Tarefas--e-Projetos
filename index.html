@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Organiza+</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <h2>Organiza+</h2>
+
+        <input id="busca" placeholder="Buscar tarefas..." oninput="renderizar()">
+
+        <h4>Projetos</h4>
+
+        <input id="nomeProjeto" placeholder="Novo projeto">
+        <button onclick="criarProjeto()">+ Criar projeto</button>
+
+        <div id="listaProjetos"></div>
+
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <div class="input-box">
+
+            <input id="tarefa" placeholder="Nova tarefa">
+
+            <input id="data" type="date">
+
+            <select id="prioridade">
+                <option>Baixa</option>
+                <option>Média</option>
+                <option>Alta</option>
+            </select>
+
+            <button onclick="adicionarTarefa()">Adicionar</button>
+
+        </div>
+
+        <!-- BARRA DE PROGRESSO -->
+        <div class="progress">
+            <div class="bar">
+                <div id="barraProgresso"></div>
+            </div>
+            <p id="textoProgresso">0% concluído</p>
+        </div>
+
+        <!-- KANBAN -->
+        <div class="kanban">
+
+            <div class="coluna">
+                <h3>Pendente</h3>
+                <div id="pendente"></div>
+            </div>
+
+            <div class="coluna">
+                <h3>Andamento</h3>
+                <div id="andamento"></div>
+            </div>
+
+            <div class="coluna">
+                <h3>Concluído</h3>
+                <div id="concluido"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
